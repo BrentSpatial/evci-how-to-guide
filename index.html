@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    padding: 8px;
+    font-family: Arial, sans-serif;
+    background: transparent;
+    color: #00245d;
+  }
+
+  .guide {
+    width: 100%;
+    max-width: 320px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
+    font-size: 12px;
+  }
+
+  .header {
+    background: #00245d;
+    color: white;
+    padding: 7px 12px;
+    font-size: 15px;
+    font-weight: bold;
+  }
+
+  .content {
+    padding: 10px 12px 12px;
+  }
+
+  ol {
+    margin: 0 0 12px;
+    padding-left: 23px;
+  }
+
+  li {
+    padding-left: 5px;
+    margin-bottom: 11px;
+    line-height: 1.35;
+  }
+
+  li::marker {
+    font-weight: bold;
+    color: #00245d;
+  }
+
+  .legend-title {
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 7px;
+  }
+
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 5px 0;
+  }
+
+  .circle {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .eligible {
+    background: #99cbff;
+  }
+
+  .not-eligible {
+    background: #abb0b0;
+  }
+
+  a {
+    color: #00245d;
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+<div class="guide">
+  <div class="header">How to use</div>
+
+  <div class="content">
+    <ol>
+      <li>🔍 Search for a property or zoom to a location.</li>
+      <li>🟠 Select an orange "Eligible" pole on the map.</li>
+      <li>Click the green "Nominate Selected Pole" button at the top of map that appears.</li>
+      <li>Complete the form and Submit.</li>
+      <li>Refer to the <a href="#" target="_blank">How to use guide (Dev Link)</a> for more information</li>
+    </ol>
+
+    <div class="legend-title">Legend</div>
+
+    <div class="legend-item">
+      <span class="circle eligible"></span>
+      <span>Pole Eligible</span>
+    </div>
+
+    <div class="legend-item">
+      <span class="circle not-eligible"></span>
+      <span>Pole Not Eligible</span>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
